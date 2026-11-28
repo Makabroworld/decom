@@ -1,0 +1,2 @@
+# keep the Gradle wrapper runnable on macOS/Linux
+android/gradlew text eol=lf

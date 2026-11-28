@@ -1,0 +1,7 @@
+{
+  "appId": "app.decom.phone",
+  "appName": "DeCom",
+  "webDir": "dist",
+  "server": { "androidScheme": "http", "cleartext": true },
+  "android": { "allowMixedContent": true, "backgroundColor": "#06070d" }
+}

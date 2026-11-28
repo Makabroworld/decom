@@ -1,0 +1,88 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "decom-headless",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "dist-electron/headless.js",
+        "--dry-run",
+        "--local",
+        "--no-qr",
+        "--port",
+        "8642",
+        "--data",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-data",
+        "--inbox",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-inbox"
+      ],
+      "port": 8642
+    },
+    {
+      "name": "decom-second",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "dist-electron/headless.js",
+        "--dry-run",
+        "--local",
+        "--no-qr",
+        "--port",
+        "8650",
+        "--data",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-data2",
+        "--inbox",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-inbox2",
+        "--name",
+        "Studio PC"
+      ],
+      "port": 8642
+    },
+    {
+      "name": "decom-ai",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/run-ai.mjs",
+        "--dry-run",
+        "--local",
+        "--no-qr",
+        "--port",
+        "8660",
+        "--data",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-data-ai",
+        "--inbox",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-inbox"
+      ],
+      "port": 8660
+    },
+    {
+      "name": "asteris",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "C:/Users/david/Asteris/node_modules/vite/bin/vite.js",
+        "preview",
+        "C:/Users/david/Asteris",
+        "--port",
+        "4180",
+        "--strictPort"
+      ],
+      "port": 4180
+    },
+    {
+      "name": "decom-tunnel",
+      "runtimeExecutable": "node",
+      "runtimeArgs": [
+        "dist-electron/headless.js",
+        "--dry-run",
+        "--local",
+        "--no-qr",
+        "--port",
+        "8670",
+        "--data",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-data-tun",
+        "--inbox",
+        "C:/Users/david/AppData/Local/Temp/claude/ac5513c7ef72b22d/c9e5dfbf-e7b7-4568-8dc7-e4d5708d794a/scratchpad/pd-inbox"
+      ],
+      "port": 8670
+    }
+  ]
+}

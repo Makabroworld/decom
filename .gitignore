@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.log
+
+# build output
+apk/
+*.apk
+
+# third-party binary (55 MB): download cloudflared.exe into vendor/ before `npm run dist`
+vendor/
+
+# local / secrets
+.env
+.env.*
+.claude/settings.local.json
